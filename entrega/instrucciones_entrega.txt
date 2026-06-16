@@ -1,0 +1,10 @@
+INSTRUCCIONES DE ENTREGA
+
+1. Revisa que el proyecto corregido funcione.
+2. Abre index.html y prueba el formulario.
+3. Abre tests.html y verifica que las pruebas aparezcan aprobadas.
+4. Guarda tus capturas en la carpeta evidencias.
+5. Comprime la carpeta completa del proyecto.
+6. Nombre sugerido del ZIP:
+   Semana11_TallerPractico_SalgadoSara.zip
+7. Sube el ZIP a Moodle en la tarea indicada por el docente.
